@@ -14,7 +14,7 @@ const calculatedFee = baseFee + distanceKm * perKmFee;
 let isFreeDelivery;
 let deliveryFee;
 
-if (isMember && orderTotal >= 50) {
+if (isMember || orderTotal >= 50) {
   isFreeDelivery = true;
   deliveryFee = 0;
 } else {
